@@ -1,0 +1,28 @@
+# .NET Build Outputs
+bin/
+obj/
+out/
+
+# Visual Studio / VS Code / Rider user files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# Unit Test & Coverlet Coverage Results
+TestResults/
+coveragereport/
+coverage.*.xml
+coverage.*.json
+*.trx
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Optional: Uncomment if appsettings.json contains a personal SQL password
+# **/appsettings.Development.json
